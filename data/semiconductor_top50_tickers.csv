@@ -1,0 +1,51 @@
+company_name,ticker,region,subsector,primary_filing_source,fiscal_year_end_month,currency,silicondesk_profile_url
+NVIDIA Corporation,NVDA,US,"AI Accelerators, CPUs & Custom ASICs",SEC EDGAR,January,USD,https://silicondeskdata.com/tracker/companies/nvda/
+"Advanced Micro Devices, Inc.",AMD,US,"AI Accelerators, CPUs & Custom ASICs",SEC EDGAR,December,USD,https://silicondeskdata.com/tracker/companies/amd/
+Broadcom Inc.,AVGO,US,"AI Accelerators, CPUs & Custom ASICs",SEC EDGAR,October,USD,https://silicondeskdata.com/tracker/companies/avgo/
+QUALCOMM Incorporated,QCOM,US,"Edge AI, Mobile, Auto SoCs & FPGAs",SEC EDGAR,September,USD,https://silicondeskdata.com/tracker/companies/qcom/
+Intel Corporation,INTC,US,"AI Accelerators, CPUs & Custom ASICs",SEC EDGAR,December,USD,https://silicondeskdata.com/tracker/companies/intc/
+Texas Instruments Incorporated,TXN,US,"Analog, Mixed-Signal, MCU & Timing ICs",SEC EDGAR,December,USD,https://silicondeskdata.com/tracker/companies/txn/
+"Analog Devices, Inc.",ADI,US,"Analog, Mixed-Signal, MCU & Timing ICs",SEC EDGAR,October,USD,https://silicondeskdata.com/tracker/companies/adi/
+NXP Semiconductors N.V.,NXPI,EU/UK (US ADR),"Analog, Mixed-Signal, MCU & Timing ICs",SEC EDGAR,December,USD,https://silicondeskdata.com/tracker/companies/nxpi/
+STMicroelectronics N.V.,STM,EU/UK (US ADR),"Power Semis, IVR, SiC/GaN & Passives",SEC EDGAR,December,USD,https://silicondeskdata.com/tracker/companies/stm/
+"Synopsys, Inc.",SNPS,US,EDA Software & Silicon IP,SEC EDGAR,October,USD,https://silicondeskdata.com/tracker/companies/snps/
+"Cadence Design Systems, Inc.",CDNS,US,EDA Software & Silicon IP,SEC EDGAR,December,USD,https://silicondeskdata.com/tracker/companies/cdns/
+Arm Holdings plc,ARM,EU/UK (US ADR),EDA Software & Silicon IP,SEC EDGAR,March,USD,https://silicondeskdata.com/tracker/companies/arm/
+Taiwan Semiconductor Manufacturing Company Limited,TSM,TW (US ADR),Logic & Specialty Foundries,SEC EDGAR,December,USD,https://silicondeskdata.com/tracker/companies/tsm/
+United Microelectronics Corporation,UMC,TW (US ADR),Logic & Specialty Foundries,SEC EDGAR,December,USD,https://silicondeskdata.com/tracker/companies/umc/
+GLOBALFOUNDRIES Inc.,GFS,US,Logic & Specialty Foundries,SEC EDGAR,December,USD,https://silicondeskdata.com/tracker/companies/gfs/
+"Samsung Electronics Co., Ltd.",005930.KS,KR,"DRAM, HBM & 3D NAND Memory Fabs",Korea DART,December,KRW,https://silicondeskdata.com/tracker/companies/005930-ks/
+SK hynix Inc.,000660.KS,KR,"DRAM, HBM & 3D NAND Memory Fabs",Korea DART,December,KRW,https://silicondeskdata.com/tracker/companies/000660-ks/
+"Micron Technology, Inc.",MU,US,"DRAM, HBM & 3D NAND Memory Fabs",SEC EDGAR,September,USD,https://silicondeskdata.com/tracker/companies/mu/
+Kioxia Holdings Corporation,285A.T,JP,"DRAM, HBM & 3D NAND Memory Fabs",Japan EDINET,March,JPY,https://silicondeskdata.com/tracker/companies/285a-t/
+ASML Holding N.V.,ASML,EU/UK (US ADR),"EUV, DUV Lithography & Mask Optics",SEC EDGAR,December,EUR,https://silicondeskdata.com/tracker/companies/asml/
+"Applied Materials, Inc.",AMAT,US,"Deposition, Etch, Epitaxy & Wafer Cleaning",SEC EDGAR,October,USD,https://silicondeskdata.com/tracker/companies/amat/
+Lam Research Corporation,LRCX,US,"Deposition, Etch, Epitaxy & Wafer Cleaning",SEC EDGAR,June,USD,https://silicondeskdata.com/tracker/companies/lrcx/
+KLA Corporation,KLAC,US,"Process Control, Metrology & Wafer Inspection",SEC EDGAR,June,USD,https://silicondeskdata.com/tracker/companies/klac/
+Tokyo Electron Limited,8035.T,JP,"Deposition, Etch, Epitaxy & Wafer Cleaning",Japan EDINET,March,JPY,https://silicondeskdata.com/tracker/companies/8035-t/
+"SCREEN Holdings Co., Ltd.",7735.T,JP,"Deposition, Etch, Epitaxy & Wafer Cleaning",Japan EDINET,March,JPY,https://silicondeskdata.com/tracker/companies/7735-t/
+Lasertec Corporation,6920.T,JP,"Process Control, Metrology & Wafer Inspection",Japan EDINET,June,JPY,https://silicondeskdata.com/tracker/companies/6920-t/
+KOKUSAI ELECTRIC CORPORATION,6525.T,JP,"Deposition, Etch, Epitaxy & Wafer Cleaning",Japan EDINET,March,JPY,https://silicondeskdata.com/tracker/companies/6525-t/
+Onto Innovation Inc.,ONTO,US,"Process Control, Metrology & Wafer Inspection",SEC EDGAR,December,USD,https://silicondeskdata.com/tracker/companies/onto/
+Coherent Corp.,COHR,US,"Optical Transceivers, CPO Engines & Lasers",SEC EDGAR,June,USD,https://silicondeskdata.com/tracker/companies/cohr/
+Advantest Corporation,6857.T,JP,"Automated Test (ATE), Handlers & Probe Cards",Japan EDINET,March,JPY,https://silicondeskdata.com/tracker/companies/6857-t/
+"Teradyne, Inc.",TER,US,"Automated Test (ATE), Handlers & Probe Cards",SEC EDGAR,December,USD,https://silicondeskdata.com/tracker/companies/ter/
+DISCO Corporation,6146.T,JP,"Bonding, Dicing, Molding & Wafer Burn-In",Japan EDINET,March,JPY,https://silicondeskdata.com/tracker/companies/6146-t/
+"Tokyo Seimitsu Co., Ltd.",7729.T,JP,"Automated Test (ATE), Handlers & Probe Cards",Japan EDINET,March,JPY,https://silicondeskdata.com/tracker/companies/7729-t/
+"Hanmi Semiconductor Co., Ltd.",042700.KS,KR,"Bonding, Dicing, Molding & Wafer Burn-In",Korea DART,December,KRW,https://silicondeskdata.com/tracker/companies/042700-ks/
+BE Semiconductor Industries N.V. (BESI),BESI.AS,EU,"Bonding, Dicing, Molding & Wafer Burn-In",Official IR (IFRS),December,EUR,https://silicondeskdata.com/tracker/companies/besi-as/
+ASMPT Limited,0522.HK,HK,"Bonding, Dicing, Molding & Wafer Burn-In",Official IR (HKFRS),December,HKD,https://silicondeskdata.com/tracker/companies/0522-hk/
+"ASE Technology Holding Co., Ltd.",ASX,TW (US ADR),OSAT & 2.5D/3D Advanced Packaging,SEC EDGAR,December,USD,https://silicondeskdata.com/tracker/companies/asx/
+"Amkor Technology, Inc.",AMKR,US,OSAT & 2.5D/3D Advanced Packaging,SEC EDGAR,December,USD,https://silicondeskdata.com/tracker/companies/amkr/
+"King Yuan Electronics Co., Ltd. (KYEC)",2449.TW,TW,OSAT & 2.5D/3D Advanced Packaging,Taiwan TWSE,December,TWD,https://silicondeskdata.com/tracker/companies/2449-tw/
+"Shin-Etsu Chemical Co., Ltd.",4063.T,JP,"300mm Silicon, SOI & Compound Epi Wafers",Japan EDINET,March,JPY,https://silicondeskdata.com/tracker/companies/4063-t/
+SUMCO Corporation,3436.T,JP,"300mm Silicon, SOI & Compound Epi Wafers",Japan EDINET,December,JPY,https://silicondeskdata.com/tracker/companies/3436-t/
+"GlobalWafers Co., Ltd.",6488.TW,TW,"300mm Silicon, SOI & Compound Epi Wafers",Taiwan TWSE,December,TWD,https://silicondeskdata.com/tracker/companies/6488-tw/
+"Ibiden Co., Ltd.",4062.T,JP,ABF/FC-BGA Package Substrates & Ceramics,Japan EDINET,March,JPY,https://silicondeskdata.com/tracker/companies/4062-t/
+Unimicron Technology Corp.,3037.TW,TW,ABF/FC-BGA Package Substrates & Ceramics,Taiwan TWSE,December,TWD,https://silicondeskdata.com/tracker/companies/3037-tw/
+"Samsung Electro-Mechanics Co., Ltd. (SEMCO)",009150.KS,KR,ABF/FC-BGA Package Substrates & Ceramics,Korea DART,December,KRW,https://silicondeskdata.com/tracker/companies/009150-ks/
+Resonac Holdings Corporation,4004.T,JP,"Electronic Materials, Filters & Packaging Resins",Japan EDINET,December,JPY,https://silicondeskdata.com/tracker/companies/4004-t/
+"Tokyo Ohka Kogyo Co., Ltd.",4186.T,JP,"Photoresists, CMP Slurries & Wet Chemicals",Japan EDINET,December,JPY,https://silicondeskdata.com/tracker/companies/4186-t/
+"Entegris, Inc.",ENTG,US,"Electronic Materials, Filters & Packaging Resins",SEC EDGAR,December,USD,https://silicondeskdata.com/tracker/companies/entg/
+MediaTek Inc.,2454.TW,TW,"AI Accelerators, CPUs & Custom ASICs",Taiwan TWSE,December,TWD,https://silicondeskdata.com/tracker/companies/2454-tw/
+"Elite Material Co., Ltd. (EMC)",2383.TW,TW,"High-Speed CCL, PCBs, Copper Foil & Magnetics",Taiwan TWSE,December,TWD,https://silicondeskdata.com/tracker/companies/2383-tw/
